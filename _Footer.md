@@ -1,1 +1,1 @@
-фівфів
+Антон Падалка - scrum master , Зізевський Даніл - developer , Швайка Андрей - product owner , Палега Єгор - developer , Кроговий Ян - developer.
